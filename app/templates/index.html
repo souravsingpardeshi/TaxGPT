@@ -1,0 +1,126 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="relative pt-20 pb-32 overflow-hidden">
+    <!-- Background Accents -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full z-0 pointer-events-none">
+        <div
+            class="absolute top-20 left-10 w-72 h-72 bg-brand-500/20 rounded-full blur-3xl mix-blend-multiply filter animate-blob">
+        </div>
+        <div
+            class="absolute top-20 right-10 w-72 h-72 bg-indigo-500/20 rounded-full blur-3xl mix-blend-multiply filter animate-blob animation-delay-2000">
+        </div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 border border-brand-100 text-brand-700 text-sm font-medium mb-8">
+            <span class="animate-pulse w-2 h-2 rounded-full bg-brand-500"></span>
+            Updated for AY 2025-26
+        </div>
+
+        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-slate-900 mb-6">
+            Master your Taxes with <br class="hidden md:block" />
+            <span class="text-gradient">Local AI Intelligence</span>
+        </h1>
+
+        <p class="mt-4 max-w-2xl mx-auto text-xl text-slate-600 mb-10">
+            Securely compute taxes, analyze Form-16, and plan deductions without your financial data ever leaving your
+            device. Powered by Ollama 3.2.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <a href="{{ url_for('main.analysis') }}"
+                class="w-full sm:w-auto px-8 py-4 bg-slate-900 text-white rounded-xl font-semibold text-lg hover:bg-slate-800 hover:-translate-y-1 transition-all shadow-lg hover:shadow-xl">
+                Start Analysis
+            </a>
+            <a href="#demo"
+                class="w-full sm:w-auto px-8 py-4 bg-white text-slate-700 border border-slate-200 rounded-xl font-semibold text-lg hover:bg-slate-50 transition-all">
+                View Demo
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Stats / Trust -->
+<section class="border-y border-slate-200 bg-white/50 backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <div class="text-3xl font-bold text-slate-900">100%</div>
+                <div class="text-sm text-slate-500 font-medium">Local & Private</div>
+            </div>
+            <div>
+                <div class="text-3xl font-bold text-slate-900">ITR-1, 2</div>
+                <div class="text-sm text-slate-500 font-medium">Forms Supported</div>
+            </div>
+            <div>
+                <div class="text-3xl font-bold text-slate-900">Instant</div>
+                <div class="text-sm text-slate-500 font-medium">OCR Extraction</div>
+            </div>
+            <div>
+                <div class="text-3xl font-bold text-slate-900">GenAI</div>
+                <div class="text-sm text-slate-500 font-medium">Reasoning Engine</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Grid -->
+<section id="features" class="py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold text-slate-900 mb-4">Why use an AI Copilot?</h2>
+            <p class="text-slate-600 text-lg">Traditional tax filing is manual and error-prone. We combine deterministic
+                math with probabilistic reasoning.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Feature 1 -->
+            <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                    <svg class="w-6 h-6 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 mb-3">Document Intelligence</h3>
+                <p class="text-slate-600">Drag & drop your Form-16, AIS, or Capital Gains statement. We extract every
+                    line item instantly.</p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-6">
+                    <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 mb-3">Regime Comparison</h3>
+                <p class="text-slate-600">Old vs New? Don't guess. We simulate both scenarios with your actual data to
+                    find maximum savings.</p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-6">
+                    <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 mb-3">Privacy First</h3>
+                <p class="text-slate-600">We use a local LLM (Ollama). Your highly sensitive financial data never
+                    touches the cloud.</p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

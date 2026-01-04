@@ -1,0 +1,13 @@
+flask
+flask-sqlalchemy
+flask-migrate
+python-dotenv
+requests
+pdfplumber
+pytesseract
+Pillow
+chromadb
+sentence-transformers
+# For efficient array operations often needed in ML/Tax logic
+numpy
+pandas
